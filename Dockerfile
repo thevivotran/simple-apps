@@ -1,5 +1,5 @@
 # Standard library only: no pip install, so the base image is the only thing to patch.
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 DATA_DIR=/data PORT=8080
 WORKDIR /srv
